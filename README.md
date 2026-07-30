@@ -30,8 +30,8 @@
 ### 方式一：下载 Windows 桌面端
 
 1. 访问本仓库的 [Releases](../../releases) 页面。
-2. 下载最新的免安装版（如 `Desmos Offline.exe`）。
-3. 确保软件与 `offline/` 文件夹处于同一目录（或直接使用打包好的完整包），双击即可运行。
+2. 下载最新的`Desmos Offline X.X.X.exe`。
+3. 下载后即可运行。
 
 ### 方式二：本地源码运行
 
